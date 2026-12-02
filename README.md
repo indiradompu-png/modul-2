@@ -6,7 +6,7 @@
 - Prodi: Teknologi Informasi
 
 # MAKSUD DAN TUJUAN REPOSITORY
-- Repository ini dibuat untuk memenuhi tugas praktikum Matematika Diskrit.Tujuan penulisan repository ini adalah untuk menerapkan logika Boolean menggunakan python melalui 8 studi kasus dalam kehidupan sehari-hari.
+- Repository ini bertujuan untuk mempelajari dan mengimplementasikan konsep teori bilangan ke dalam program Python, meliputi fungsi modular, bilangan ganjil dan genap, bilangan prima, Faktor Persekutuan Terbesar (FPB), Kelipatan Persekutuan Terkecil (KPK), serta konversi bilangan desimal ke heksadesimal. Melalui repository ini, setiap materi diterapkan dalam bentuk program Python untuk memahami proses perhitungan dan penggunaan algoritma secara sederhana.
 
 # STUDI KASUS
 - Analisi Bilangan Menggunakan Fungsi Modular Dalam Python
